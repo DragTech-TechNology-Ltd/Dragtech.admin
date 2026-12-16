@@ -19,13 +19,13 @@ export function Today() {
     companyNumber: "",
     sector: "clinical",
     roleTitle: "",
-    agentName: "Mara",
+    agentName: "Drax",
     reminderConsent: false,
     actingForBusiness: false,
   });
 
-  if (loading) return <p className="h-page h-quiet">Opening Handline…</p>;
-  if (error || !state) return <p className="h-page h-quiet">{error ?? "Handline could not open."}</p>;
+  if (loading) return <p className="h-page h-quiet">Opening Comparison Dragon Assistant…</p>;
+  if (error || !state) return <p className="h-page h-quiet">{error ?? "Comparison Dragon Assistant could not open."}</p>;
 
   async function saveBusiness(event: FormEvent) {
     event.preventDefault();
@@ -46,7 +46,7 @@ export function Today() {
     return (
       <main className="h-page">
         <p className="h-kicker">For businesses</p>
-        <h1 className="h-title">Handline keeps the agent, the hosted line, and your mobile on one call.</h1>
+        <h1 className="h-title">Comparison Dragon Assistant keeps Drax, the hosted line, and your mobile on one call.</h1>
         <p className="h-lead">
           It is for a small business that can connect a CRM and, where it keeps patient records, a medical platform.
           It is a business line, with the contracts those systems require confirmed before their data joins a call.

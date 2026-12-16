@@ -13,11 +13,11 @@ export function assertWrite(request: Request): Response | null {
   if (site === null) {
     const origin = request.headers.get("origin");
     if (origin === null || origin === "null") {
-      return json({ error: "This action has to come from Handline." }, 403);
+      return json({ error: "This action has to come from Comparison Dragon Assistant." }, 403);
     }
     return null;
   }
-  return json({ error: "This action has to come from Handline." }, 403);
+  return json({ error: "This action has to come from Comparison Dragon Assistant." }, 403);
 }
 
 export async function readBody(request: Request): Promise<Record<string, unknown> | Response> {

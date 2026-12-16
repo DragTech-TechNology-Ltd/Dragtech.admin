@@ -9,7 +9,7 @@ export function Compliance() {
   const { state, error, loading, busy, send } = useHandline();
   const [reasons, setReasons] = useState<string[]>([]);
   if (loading) return <p className="h-page h-quiet">Opening the control list…</p>;
-  if (error || !state) return <p className="h-page h-quiet">{error ?? "Handline could not open."}</p>;
+  if (error || !state) return <p className="h-page h-quiet">{error ?? "Comparison Dragon Assistant could not open."}</p>;
 
   const business = state.business;
   const medicalUsed = business?.sector === "clinical";

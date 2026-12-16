@@ -34,7 +34,7 @@ export function Connections() {
   }, [slot, state]);
 
   if (loading) return <p className="h-page h-quiet">Opening connections…</p>;
-  if (error || !state) return <p className="h-page h-quiet">{error ?? "Handline could not open."}</p>;
+  if (error || !state) return <p className="h-page h-quiet">{error ?? "Comparison Dragon Assistant could not open."}</p>;
   if (!state.business) {
     return (
       <main className="h-page">
@@ -72,7 +72,7 @@ export function Connections() {
       <p className="h-kicker">Connections</p>
       <h1 className="h-title">Name the systems this business uses.</h1>
       <p className="h-lead">
-        Handline is prepared for the major CRMs, medical platforms, and hosted phone systems below.
+        Comparison Dragon Assistant is prepared for the major CRMs, medical platforms, and hosted phone systems below.
         This copy answers from sample records. Name the account you use and that connector can be switched on.
         A live medical connector uses only that supplier’s own partner or FHIR interface.
       </p>
@@ -100,7 +100,7 @@ export function Connections() {
         <form className="h-card h-form" onSubmit={saveMobile}>
           <h2>The mobile that may join the agent</h2>
           <p className="h-quiet">
-            This is the Handline bridge. The hosted platform presents the business number. Your mobile is dialled as another leg, and the caller does not see it.
+            This is the Assistant bridge. The hosted platform presents the business number. Your mobile is dialled as another leg, and the caller does not see it. Drax stays on the call with you.
             For a dry run, use 07700 900482. That range is never dialled.
           </p>
           {state.mobile && <p>Authorised: {state.mobile.label}, {state.mobile.display}.</p>}
@@ -157,7 +157,7 @@ export function Connections() {
                 />
                 <span>
                   {slot === "medical"
-                    ? "I confirm the contracts for this medical platform are already in place. That is a data processing agreement, and a business associate agreement where any record is a US patient’s. Handline does not sign those."
+                    ? "I confirm the contracts for this medical platform are already in place. That is a data processing agreement, and a business associate agreement where any record is a US patient’s. Comparison Dragon Assistant does not sign those."
                     : slot === "crm"
                       ? "I confirm a data processing agreement already covers this CRM."
                       : "I confirm this business may place and join calls on this platform."}

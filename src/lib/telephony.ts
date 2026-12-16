@@ -90,7 +90,7 @@ async function twilioBridge(input: {
     provider: "twilio",
     bridgeId: conference,
     sample: false,
-    note: "Twilio joined the caller and your mobile. The presented number is the Twilio number. The agent remains the call controller in Handline.",
+    note: "Twilio joined the caller and your mobile. The presented number is the Twilio number. Drax remains the call controller in Comparison Dragon Assistant.",
   };
 }
 

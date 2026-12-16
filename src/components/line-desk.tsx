@@ -42,7 +42,7 @@ export function LineDesk() {
   }, [call?.transcript.length, call?.state]);
 
   if (loading) return <p className="h-page h-quiet">Opening the line…</p>;
-  if (error || !state) return <p className="h-page h-quiet">{error ?? "Handline could not open."}</p>;
+  if (error || !state) return <p className="h-page h-quiet">{error ?? "Comparison Dragon Assistant could not open."}</p>;
   if (!state.business) {
     return (
       <main className="h-page">

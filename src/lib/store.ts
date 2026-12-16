@@ -128,7 +128,7 @@ export async function saveBusiness(viewer: Viewer, body: Record<string, unknown>
   if (!tradingName) problems.push("Enter the name callers should hear.");
   if (!roleTitle) problems.push("Enter your role at the business.");
   if (!agentName || !/^[A-Za-z][A-Za-z .'-]{1,23}$/.test(agentName)) {
-    problems.push("Give the agent a name, using letters, such as Mara.");
+    problems.push("Give the agent a name, using letters, such as Drax.");
   }
   if (!countryCode) problems.push("Choose the country of the business.");
   if (!sector) problems.push("Say whether this business keeps a medical record.");
@@ -383,7 +383,7 @@ export async function actOnCall(viewer: Viewer, id: string, body: Record<string,
     mobileE164: mobile?.e164 ?? "",
     platformId: connectors.telephony?.platformId ?? "",
     ringForReal: body.ringForReal === true,
-    brief: "Handline whisper. The caller cannot hear this.",
+    brief: "Drax. The caller cannot hear this.",
   });
   const lines: DraftLine[] = bridgeLines(action, ctx, result.note);
   const next = existing.concat(withIds(lines, existing.length + 1));

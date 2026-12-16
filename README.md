@@ -1,6 +1,6 @@
-# Handline
+# Comparison Dragon Assistant
 
-Handline is Dragtech’s end-user line for a small business. An AI agent answers on the business’s hosted phone platform, and an authorised mobile can join that same call. Callers keep seeing the business number.
+Comparison Dragon Assistant is the end-user line from Comparison Dragon (comparethedragon.com) for a small business. Drax, the assistant, answers on the business’s hosted phone platform, and an authorised mobile can join that same call. Callers keep seeing the business number. Support is support@comparethedragon.com.
 
 CRM context and, for a clinical business, a minimum appointment record stay off the call until that business confirms the contract the platform requires. Clinical notes are not put on the call.
 

@@ -9,8 +9,8 @@ const display = Fraunces({ subsets: ["latin"], variable: "--font-display" });
 const sans = Outfit({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Handline",
-  description: "The AI agent on your business phone line and your mobile.",
+  title: "Comparison Dragon Assistant",
+  description: "Drax, the Comparison Dragon assistant, on your business phone line and your mobile.",
 };
 
 export const dynamic = "force-dynamic";
@@ -44,10 +44,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <Shell viewer={viewer}>{children}</Shell>
         ) : (
           <main className="h-signed-out">
-            <p className="h-kicker">Handline</p>
+            <p className="h-kicker">Comparison Dragon</p>
             <h1 className="h-title">Sign-in is required.</h1>
             <p className="h-lead">
-              Handline is for a business. It opens for the person signed in to Grok Build. This page has no signed-in viewer.
+              Comparison Dragon Assistant is for a business. It opens for the person signed in to Grok Build. This page has no signed-in viewer. Support is support@comparethedragon.com.
             </p>
           </main>
         )}

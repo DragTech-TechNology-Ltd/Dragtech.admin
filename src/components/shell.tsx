@@ -25,11 +25,11 @@ export function Shell({ viewer, children }: { viewer: ShellViewer; children: Rea
     <div className="h-shell">
       <aside className="h-rail">
         <Link href="/" className="h-brand">
-          <small>Dragtech</small>
-          <strong>Handline</strong>
+          <small>Comparison Dragon</small>
+          <strong>Assistant</strong>
         </Link>
-        <p className="h-strap">The agent on your business line and your mobile.</p>
-        <nav className="h-nav" aria-label="Handline">
+        <p className="h-strap">Drax, on your business line and your mobile.</p>
+        <nav className="h-nav" aria-label="Comparison Dragon Assistant">
           {LINKS.map((link) => {
             const current = link.href === "/" ? path === "/" : path.startsWith(link.href);
             return (
@@ -46,7 +46,8 @@ export function Shell({ viewer, children }: { viewer: ShellViewer; children: Rea
       </aside>
       <div className="h-main">
         <div className="h-banner">
-          <strong>Sample data.</strong> Callers, appointments, and the phone line are fictional until you name a live account.
+          <strong>Comparison Dragon.</strong> comparethedragon.com · support@comparethedragon.com.
+          <strong> Sample data.</strong> Callers, appointments, and the phone line are fictional until you name a live account.
           {viewer.simulated ? " This local preview is a simulated sign-in, not your account." : ""}
           {viewer.preview ? " Preview records stay separate from the live app." : ""}
         </div>

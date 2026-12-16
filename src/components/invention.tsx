@@ -5,21 +5,21 @@ import { useHandline } from "./use-handline";
 export function Invention() {
   const { state, error, loading } = useHandline();
   if (loading) return <p className="h-page h-quiet">Opening the invention record…</p>;
-  if (error || !state) return <p className="h-page h-quiet">{error ?? "Handline could not open."}</p>;
+  if (error || !state) return <p className="h-page h-quiet">{error ?? "Comparison Dragon Assistant could not open."}</p>;
   const business = state.business;
 
   return (
     <main className="h-page">
       <p className="h-kicker">Draft for counsel · 16 December 2026</p>
-      <h1 className="h-title">The Handline bridge</h1>
+      <h1 className="h-title">The Assistant bridge</h1>
       <p className="h-lead">
         An invention record for your patent attorney. This is not a filed application, not a filing receipt, and not a granted patent.
-        Handline cannot file at the UK IPO or anywhere else.
+        Comparison Dragon Assistant cannot file at the UK IPO or anywhere else.
       </p>
       <p>
         Prepared for the signed-in viewer{state.viewer.simulated ? " of this local preview" : `, ${state.viewer.name}`}.
         {business ? ` The business named in this copy is ${business.legalName}.` : " Name the business on Today and it will appear here."}
-        {" "}The repository is under DragTech Technology Ltd. Whether the applicant is you or that company is for counsel, and for an assignment if one is needed.
+        {" "}The product is Comparison Dragon Assistant, from Comparison Dragon at comparethedragon.com. Support is support@comparethedragon.com. Whether the applicant is you or Comparison Dragon is for counsel, and for an assignment if one is needed.
       </p>
       <section className="h-panel">
         <h2>The method</h2>

@@ -12,6 +12,6 @@ export async function GET(request: Request) {
     return json(await buildState(who));
   } catch (error) {
     logSafe(error);
-    return json({ error: "Handline could not open your records." }, 500);
+    return json({ error: "Comparison Dragon Assistant could not open your records." }, 500);
   }
 }

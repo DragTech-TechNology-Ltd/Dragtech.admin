@@ -18,6 +18,6 @@ export async function POST(request: Request) {
   } catch (error) {
     if (error instanceof GateStop) return json({ error: error.reasons[0], reasons: error.reasons }, 409);
     logSafe(error);
-    return json({ error: "Handline could not open the call." }, 500);
+    return json({ error: "Comparison Dragon Assistant could not open the call." }, 500);
   }
 }

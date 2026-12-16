@@ -20,6 +20,6 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
   } catch (error) {
     if (error instanceof GateStop) return json({ error: error.reasons[0], reasons: error.reasons }, 409);
     logSafe(error);
-    return json({ error: "Handline could not update the call." }, 500);
+    return json({ error: "Comparison Dragon Assistant could not update the call." }, 500);
   }
 }

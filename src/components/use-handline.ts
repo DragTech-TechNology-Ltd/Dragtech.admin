@@ -18,13 +18,13 @@ export function useHandline() {
       const response = await fetch("/api/state", { headers: { accept: "application/json" } });
       const data: unknown = await response.json().catch(() => null);
       if (!response.ok || !data || typeof data !== "object") {
-        setError(response.status === 401 ? "Your sign-in needs a refresh." : "Handline could not open your records.");
+        setError(response.status === 401 ? "Your sign-in needs a refresh." : "Comparison Dragon Assistant could not open your records.");
         return;
       }
       setState(data as AppState);
       setError(null);
     } catch {
-      setError("Handline could not open your records.");
+      setError("Comparison Dragon Assistant could not open your records.");
     } finally {
       setLoading(false);
     }
@@ -56,7 +56,7 @@ export function useHandline() {
       setError(null);
       return { ok: true, callId: data.callId };
     } catch {
-      return { ok: false, error: "Handline could not reach the line.", reasons: ["Handline could not reach the line."] };
+      return { ok: false, error: "Comparison Dragon Assistant could not reach the line.", reasons: ["Comparison Dragon Assistant could not reach the line."] };
     } finally {
       setBusy(false);
     }
