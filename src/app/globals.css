@@ -204,6 +204,14 @@ a { color: var(--pine); }
 
 .h-button { background: var(--pine); color: #f4efe6; }
 
+.h-call {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  min-height: 52px;
+  padding-inline: 22px;
+}
+
 .h-button:disabled, .h-button-copper:disabled { opacity: 0.55; cursor: wait; }
 
 .h-button-copper { background: var(--copper); color: #fffaf3; }

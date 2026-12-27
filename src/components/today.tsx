@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { SCENARIO_CHOICES } from "../lib/choices";
 import { greeting } from "../lib/time";
+import { CallMobile } from "./call-mobile";
 import { Reasons } from "./reasons";
 import { useHandline } from "./use-handline";
 
@@ -45,7 +46,8 @@ export function Today() {
   if (!state.business) {
     return (
       <main className="h-page">
-        <p className="h-kicker">For businesses</p>
+        <CallMobile />
+        <p className="h-kicker" style={{ marginTop: 28 }}>For businesses</p>
         <h1 className="h-title">Comparison Dragon Assistant keeps Drax, the hosted line, and your mobile on one call.</h1>
         <p className="h-lead">
           It is for a small business that can connect a CRM and, where it keeps patient records, a medical platform.
@@ -138,7 +140,8 @@ export function Today() {
 
   return (
     <main className="h-page">
-      <p className="h-kicker">{greeting()}</p>
+      <CallMobile />
+      <p className="h-kicker" style={{ marginTop: 28 }}>{greeting()}</p>
       <h1 className="h-title">{business.tradingName}</h1>
       <p className="h-lead">
         {business.agentName} answers on the business line. Your mobile can join that call, and callers keep seeing the business number.
